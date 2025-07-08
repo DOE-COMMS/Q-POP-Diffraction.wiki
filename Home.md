@@ -1,4 +1,4 @@
-Welcome to the Q-POP-Diffraction wiki!
+# Welcome to the Q-POP-Diffraction wiki!
 
 This CUDA C++-based tool computes the diffraction pattern of a material microstructure as predicted by phase-field simulations. 
 
@@ -8,4 +8,8 @@ To use this tool, input
 
 Q-POP-Diffraction will return the corresponding diffraction intensity distribution in the reciprocal space.
 
-Formalism of the diffraction computation can be found in Yang, T. et al. Computing diffraction patterns of microstructures from phase-field simulations. Acta Mater. 239, 118258 (2022).
+Formalism of the diffraction computation can be found in Yang, T. et al.[1].
+
+***
+
+[1]: Yang, Tiannan, Cheng Dai, Vladimir A. Stoica, Fei Xue, Huaiyu Wang, Yanzhou Ji, Venkatraman Gopalan, and Long-Qing Chen. [“Computing Diffraction Patterns of Microstructures from Phase-Field Simulations.”](https://doi.org/10.1016/j.actamat.2022.118258.) Acta Materialia 239 (October 15, 2022): 118258.
